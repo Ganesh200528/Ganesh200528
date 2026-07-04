@@ -19,7 +19,7 @@
 - 🌱 Currently building backend development skills with FastAPI, PostgreSQL, and SQLAlchemy
 - 🔍 Experienced in data analysis using SQL, Power BI, and Python
 - 🎯 Actively preparing for campus placements in software/IT roles
-- 📩 Reach me at thatavarthivenkatanagaganesh@gmail.com
+- 📩 Reach me at tvnganesh28@gmail.com
 
 ---
 
