@@ -5,7 +5,7 @@
   <a href="https://linkedin.com/in/t-v-n-ganesh28" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:thatavarthivenkatanagaganesh@gmail.com">
+  <a href="mailto:tvnganesh28@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
